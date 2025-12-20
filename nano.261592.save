@@ -1,0 +1,9 @@
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=job_user
+DB_PASSWORD=votre_password
+DB_NAME=job_scraper_db
+
+FLASK_ENV=development
+SECRET_KEY=ma_cle_secrete_super_longue_et_securisee
+CACHE_DURATION_MINUTES=30
