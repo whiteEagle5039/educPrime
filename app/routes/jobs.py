@@ -12,7 +12,7 @@ scraper_service = ScraperService()
 job_service = JobService()
 
 
-@jobs_bp.route('/', methods=['GET'])
+@jobs_bp.route('/', methods=['GET'], strict_slashes=False)
 def get_all_jobs():
     """GET /api/jobs - Récupère toutes les offres (avec cache)"""
     
